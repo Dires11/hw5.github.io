@@ -39,10 +39,9 @@ div img {
 	gap: 4%;
 }
 
-/* attribute selector to give some margin between columns and apply styles to flex items */
-
 
 /* I commented this out and added more robust option (gap) to the parent container
+/* attribute selector to give some margin between columns and apply styles to flex items */
 /* [class*="col-"] {
 	margin-left: 4%;
 	flex: 0 0 92%;
@@ -89,7 +88,8 @@ div img {
   .col-5 {
 	flex: 0 0 48%;
   }
-  .col-5:first-child {
+  .col-5:nth-child(2) {
+	order: -1;
 	flex: 0 0 100%;
   }
   
@@ -105,8 +105,7 @@ div img {
 		flex: 1;
 	}
   
-  
-  
+
 	.col-2 {
 		flex: 1;
 	}
@@ -125,10 +124,9 @@ div img {
 	.col-5 {
 		flex: 1;
 	}
-	.col-5:first-child {
-		flex: 1;
-	}
+	
 	.col-5:nth-child(2){
+		order: 0;
 		flex: 2;
 	}
 	.col-6 {
